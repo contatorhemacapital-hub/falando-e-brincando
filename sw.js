@@ -1,7 +1,7 @@
-// Falando e Brincando — funciona offline.
+﻿// Falando e Brincando — funciona offline.
 // Com internet: busca a versão mais nova e atualiza a cópia salva.
 // Sem internet: usa a cópia salva no aparelho.
-const CACHE = 'falando-brincando-v2';
+const CACHE = 'falando-brincando-v3';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
